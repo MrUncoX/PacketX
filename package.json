@@ -1,0 +1,8 @@
+{
+  "name": "packetx",
+  "private": true,
+  "dependencies": {
+    "puppeteer": "^25.16.0",
+    "puppeteer-core": "^25.16.0"
+  }
+}

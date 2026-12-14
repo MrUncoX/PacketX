@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /PacketX/
+
+Sitemap: https://mruncox.github.io/PacketX/sitemap.xml
